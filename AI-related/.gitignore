@@ -1,0 +1,4 @@
+*.safetensors
+outputs/
+venv/
+Fooocus/
